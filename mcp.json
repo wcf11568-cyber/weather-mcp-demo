@@ -1,0 +1,15 @@
+{
+    "mcpServers": {
+        "weather": {
+            "timeout": 60,
+            "command": "uv",
+            "args": [
+                "--directory",
+                "${workspaceFolder}",
+                "run",
+                "weather.py"
+            ],
+            "transportType": "stdio"
+        }
+    }
+}

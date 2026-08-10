@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: weather-server
+Version: 0.1.0
+Summary: 一个简单的 MCP Weather Server
+Requires-Python: >=3.10
+Requires-Dist: mcp>=0.1.0
+Requires-Dist: requests>=2.31.0
